@@ -13,8 +13,7 @@ python main.py
 
 #모듈 & 클래스 & 메서드설명 
 
-
--baseball.py (게임 시작 모듈)
+#-baseball.py (게임 시작 모듈)
 
 -NumberBaseball (게임 시작 전을 작성 하는 클래스)
 
@@ -31,7 +30,7 @@ python main.py
 -random_number (컴퓨터의 랜덤 숫자를 뽑기 위한 인스턴스 메서드)
 
 
--game.py (게임 실행 모듈)
+#-game.py (게임 실행 모듈)
 
 -GamePlay (전체적인 게임 실행을 위한 클래스)
 
@@ -46,7 +45,7 @@ python main.py
 -check_out (아웃을 판정하는 정적 메서드)
 
 
--hint.py (게임 힌트 모듈)
+#-hint.py (게임 힌트 모듈)
 
 -Gamehint (게임 힌트를 알려주는 클래스)
 
@@ -63,7 +62,7 @@ python main.py
 -gameover (성공과 실패의 결과를 나타내는 인스턴스 메서드)
 
 
--main.py (게임 출력 모듈)
+#-main.py (게임 출력 모듈)
 
 각 모듈의 클래스를 불러와 게임을 출력하는 모듈입니다.
 
