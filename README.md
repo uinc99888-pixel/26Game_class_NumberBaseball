@@ -4,7 +4,7 @@
 
 ## 실행 방법
 ''' python
-!pip clone https://github.com/uinc99888-pixel/26Game_class_NumberBaseball.git
+!git clone https://github.com/uinc99888-pixel/26Game_class_NumberBaseball.git
 '''
 
 ## 하는 방법
