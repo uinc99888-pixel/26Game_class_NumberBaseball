@@ -12,14 +12,23 @@
 python main.py
 
 #모듈 & 클래스 & 메서드설명 
-#-baseball.py (게임 시작 모듈)
-#-NumberBaseball (게임 시작 전을 작성 하는 클래스)
-#-start (게임 시작을 나타내는 인스턴스 메서드)
-#-difficulty (난이도를 설정하는 인스턴스 메서드)
-#-set_difficulty (난이도에 따른 숫자 범위를 설정하는 클래스 메서드)
-#-get_number_range (숫자의 범위를 가져오는 클래스 메서드)
-#-get_max_attempts (플레이어의 최대 기회를 가져오는 클래스 메서드)
-#-random_number (컴퓨터의 랜덤 숫자를 뽑기 위한 인스턴스 메서드)
+
+-baseball.py (게임 시작 모듈)
+
+-NumberBaseball (게임 시작 전을 작성 하는 클래스)
+
+
+-start (게임 시작을 나타내는 인스턴스 메서드)
+
+-difficulty (난이도를 설정하는 인스턴스 메서드)
+
+-set_difficulty (난이도에 따른 숫자 범위를 설정하는 클래스 메서드)
+
+-get_number_range (숫자의 범위를 가져오는 클래스 메서드)
+
+-get_max_attempts (플레이어의 최대 기회를 가져오는 클래스 메서드)
+
+-random_number (컴퓨터의 랜덤 숫자를 뽑기 위한 인스턴스 메서드)
 
 -game.py (게임 실행 모듈)
 -GamePlay (전체적인 게임 실행을 위한 클래스)
